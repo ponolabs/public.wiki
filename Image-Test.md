@@ -1,1 +1,1 @@
-![Alt text](https://assets.digitalocean.com/articles/alligator/boo.svg "a title")
+![pants2](https://www.pngwing.com/en/free-png-npucg)
