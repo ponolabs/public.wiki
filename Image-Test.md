@@ -1,1 +1,1 @@
-![Pants?!](image https://www.pngwing.com/en/free-png-zibrx "Pants")
+![Alt text](https://assets.digitalocean.com/articles/alligator/boo.svg "a title")
