@@ -16,5 +16,13 @@ But most important
 
 Metrics are not charts, schedules, goals, counts of activity or snapshots (one time status measures.
 
+# General Tips
+* Metrics don't necessarily provide answers, they promote questions.    Why is our story cycle time increasing?  There could be a lot of reasons for cycle time to increase (external dependencies, stories not meeting Definition of Ready, entire team had to go to unplanned mandatory training, etc.).  Feel free to openly discuss.   The value is in the conversation.
+* Analyze the trend.   Try not to over-react for single point in time (e.g. a single sprint deviation from expected).   Wait for 3 or 4 consecutive sprints and analyze the trend.   Are we getting better over time?   Degrading over time? 
+* If the trends are negative to the goal, consider doing a "5 Whys" exercise, Fish Bone Diagram or other technique with team to identify root cause problem and then identify actions or solutions that can be taken to improve.
+* Don't be afraid to evolve the metrics over time.   Establish a target or goal to achieve (e.g. setting upper and lower control limits).  When those limits are consistently met, consider adjusting them by setting a more aggressive target or goal to achieve.
+
+
+
 
 
