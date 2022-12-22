@@ -3,24 +3,24 @@
 Agile metrics help agile development teams and their management measure the effectiveness and efficiency of their practices, work quality, product quality, predictability, and health of the team.   Over time we eventually plan to evolve metrics to include outcomes (changes in behaviors of our customers and users) and impact to the business (e.g. number of renewals, number of subsribers, etc.)
 
 Metrics are measurements we can use.   They foster process understanding and motivate action to continually improve the way we do business.   Attributes of good metrics:
-* Accepted as meaningful to customers and managers
-* Tells how well goals are being met
-* Simple, understandable, logical and repeatable
-* Show a trend
-* Unambiguously defined
-* Data is economical to collect
-* Timely
+> * Accepted as meaningful to customers and managers
+> * Tells how well goals are being met
+> * Simple, understandable, logical and repeatable
+> * Show a trend
+> * Unambiguously defined
+> * Data is economical to collect
+> * Timely
 
 But most important
-* Drives appropriate action
+> * Drives appropriate action
 
 Metrics are not charts, schedules, goals, counts of activity or snapshots (one time status measures.
 
 # General Tips
-* Metrics don't necessarily provide answers, they promote questions.    Why is our story cycle time increasing?  There could be a lot of reasons for cycle time to increase (external dependencies, stories not meeting Definition of Ready, entire team had to go to unplanned mandatory training, etc.).  Feel free to openly discuss.   The value is in the conversation.
-* Analyze the trend.   Try not to over-react for single point in time (e.g. a single sprint deviation from expected).   Wait for 3 or 4 consecutive sprints and analyze the trend.   Are we getting better over time?   Degrading over time? 
-* If the trends are negative to the goal, consider doing a "5 Whys" exercise, Fish Bone Diagram or other technique with team to identify root cause problem and then identify actions or solutions that can be taken to improve.
-* Don't be afraid to evolve the metrics over time.   Establish a target or goal to achieve (e.g. setting upper and lower control limits).  When those limits are consistently met, consider adjusting them by setting a more aggressive target or goal to achieve.
+> * Metrics don't necessarily provide answers, they promote questions.    Why is our story cycle time increasing?  There could be a lot of reasons for cycle time to increase (external dependencies, stories not meeting Definition of Ready, entire team had to go to unplanned mandatory training, etc.).  Feel free to openly discuss.   The value is in the conversation.
+> * Analyze the trend.   Try not to over-react for single point in time (e.g. a single sprint deviation from expected).   Wait for 3 or 4 consecutive sprints and analyze the trend.   Are we getting better over time?   Degrading over time? 
+> * If the trends are negative to the goal, consider doing a "5 Whys" exercise, Fish Bone Diagram or other technique with team to identify root cause problem and then identify actions or solutions that can be taken to improve.
+> * Don't be afraid to evolve the metrics over time.   Establish a target or goal to achieve (e.g. setting upper and lower control limits).  When those limits are consistently met, consider adjusting them by setting a more aggressive target or goal to achieve.
 
 
 
