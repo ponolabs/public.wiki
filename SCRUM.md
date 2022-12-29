@@ -1,4 +1,4 @@
-# # Definition of ready
+# Definition of ready
 
 Purpose: a team-generated set of guidelines for PBIs to be considered or accepted into the sprint backlog
 
@@ -20,6 +20,6 @@ Adjust your Definition of Ready accordingly
 It's up to the team's discretion if a certain guideline is not needful to have prior to pulling it into a sprint. If they were wrong, then use that as a learning opportunity for the team to carefully consider the Definition of Ready next time.  
 
 
-# # Definition of Done
+# Definition of Done
 
 
