@@ -1,5 +1,7 @@
 # Definition of Ready
 
+![Nice pants!](https://newfolddigital-my.sharepoint.com/:p:/g/personal/lisi_senabre_newfold_com/EdoHSIkuRMlDox1PMRc3nHMBtCnY6hyrkMq7xb2ywsa2QA?e=RhNSdL)
+
 ### Purpose: a team-generated set of guidelines for PBIs to be considered or accepted into the sprint backlog
 
 ### Who Participates:  Whole Team
