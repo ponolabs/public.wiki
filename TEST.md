@@ -52,3 +52,7 @@ Test <br />
 pants in repo test  
 
 ![pants_from _repo](https://github.com/ponolabs/public/blob/main/images/png-transparent-cargo-pants-khaki-pocket-pant-zipper-waist-trousers-thumbnail.png?raw=true)
+
+
+Pants jpg file
+![shorts](https://github.com/ponolabs/public/blob/main/images/pants-5131118.jpg?raw=true)
