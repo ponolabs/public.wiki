@@ -15,7 +15,7 @@ Everyone who takes part in completing an increment of work<br />
     <th>Inputs</th>    <th>Activites</th>    <th>Outputs</th>
  </tr>
  <tr>
-    <td>
+    <td><!-- a normal html comment -->
 Start with what you do now<br /> 
 You'll note the scale with vary, be patient and let your team document as much as they can.<br /> 
 Don't worry if there are duplicates, you'll take care of them in the next step.<br /> 
