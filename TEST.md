@@ -63,5 +63,8 @@ https://www.youtube.com/watch?v=k9nsyVovUZ8
 ## youtube open link in new tab test
 
 
-## image from issues test.
+## image from issues tests.
 ![launch](https://user-images.githubusercontent.com/119558128/211324145-7a0d39ac-ed88-49d5-97b2-d3757313820c.png)
+
+and 2nd image from 2nd comment... one image per comment?
+![kanban thing](https://user-images.githubusercontent.com/119558128/211324644-ee5ed950-85bc-4db6-b5b8-bd316ee1d7e0.png)
